@@ -43,6 +43,8 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Models\AlkoholMentes.cs" />
+    <Compile Include="Models\Alkoholos.cs" />
     <Compile Include="Models\Desszert.cs" />
     <Compile Include="Models\Etel.cs" />
     <Compile Include="Models\Foetel.cs" />
