@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace AbsztraktEtterem.Services
 {
-    internal class Etterem
+    internal class Program
     {
     }
 }

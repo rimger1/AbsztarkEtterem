@@ -43,16 +43,13 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Models\Asztal.cs" />
     <Compile Include="Models\Desszert.cs" />
     <Compile Include="Models\Etel.cs" />
     <Compile Include="Models\Foetel.cs" />
-    <Compile Include="Models\Foglalas.cs" />
     <Compile Include="Models\Ital.cs" />
-    <Compile Include="Models\Rendeles.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="Services\Etterem.cs" />
-    <Compile Include="Services\FajlKezelo.cs" />
+    <Compile Include="Services\FileIO.cs" />
+    <Compile Include="Services\Program.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />

@@ -3,10 +3,11 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.IO;
 
-namespace AbsztraktEtterem.Models
+namespace AbsztraktEtterem.Services
 {
-    internal class Foglalas
+    internal class FileIO
     {
     }
 }
