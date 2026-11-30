@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace AbsztraktEtterem
+namespace AbsztraktEtterem.Services
 {
-    internal class Etel
+    internal class Etterem
     {
     }
 }

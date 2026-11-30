@@ -4,10 +4,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace AbsztraktEtterem
+namespace AbsztraktEtterem.Models
 {
-    internal class Ital
+    internal class Etel
     {
-        
+
     }
 }
