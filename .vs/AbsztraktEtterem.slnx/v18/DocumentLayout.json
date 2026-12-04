@@ -1,12 +1,156 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\xampp\\htdocs\\aszmof\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|D:\\xampp\\htdocs\\aszmof\\absztraktetterem\\services\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|solutionrelative:absztraktetterem\\services\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|D:\\xampp\\htdocs\\aszmof\\absztraktetterem\\services\\fileio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|solutionrelative:absztraktetterem\\services\\fileio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|d:\\xampp\\htdocs\\aszmof\\absztraktetterem\\models\\alkoholmentes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|solutionrelative:absztraktetterem\\models\\alkoholmentes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|d:\\xampp\\htdocs\\aszmof\\absztraktetterem\\models\\ital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|solutionrelative:absztraktetterem\\models\\ital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|D:\\xampp\\htdocs\\aszmof\\absztraktetterem\\models\\foetel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|solutionrelative:absztraktetterem\\models\\foetel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|D:\\xampp\\htdocs\\aszmof\\absztraktetterem\\models\\etel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|solutionrelative:absztraktetterem\\models\\etel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|D:\\xampp\\htdocs\\aszmof\\absztraktetterem\\models\\desszert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|solutionrelative:absztraktetterem\\models\\desszert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|d:\\xampp\\htdocs\\aszmof\\absztraktetterem\\models\\alkoholos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|solutionrelative:absztraktetterem\\models\\alkoholos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Services\\Program.cs",
+              "RelativeDocumentMoniker": "AbsztraktEtterem\\Services\\Program.cs",
+              "ToolTip": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Services\\Program.cs",
+              "RelativeToolTip": "AbsztraktEtterem\\Services\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:08:28.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AlkoholMentes.cs",
+              "DocumentMoniker": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\AlkoholMentes.cs",
+              "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\AlkoholMentes.cs",
+              "ToolTip": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\AlkoholMentes.cs",
+              "RelativeToolTip": "AbsztraktEtterem\\Models\\AlkoholMentes.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:09:05.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Ital.cs",
+              "DocumentMoniker": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\Ital.cs",
+              "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\Ital.cs",
+              "ToolTip": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\Ital.cs",
+              "RelativeToolTip": "AbsztraktEtterem\\Models\\Ital.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:08:28.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileIO.cs",
+              "DocumentMoniker": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Services\\FileIO.cs",
+              "RelativeDocumentMoniker": "AbsztraktEtterem\\Services\\FileIO.cs",
+              "ToolTip": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Services\\FileIO.cs",
+              "RelativeToolTip": "AbsztraktEtterem\\Services\\FileIO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:08:28.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Alkoholos.cs",
+              "DocumentMoniker": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\Alkoholos.cs",
+              "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\Alkoholos.cs",
+              "ToolTip": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\Alkoholos.cs",
+              "RelativeToolTip": "AbsztraktEtterem\\Models\\Alkoholos.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwBoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:09:13.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Desszert.cs",
+              "DocumentMoniker": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\Desszert.cs",
+              "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\Desszert.cs",
+              "ToolTip": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\Desszert.cs",
+              "RelativeToolTip": "AbsztraktEtterem\\Models\\Desszert.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwCQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:08:28.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Foetel.cs",
+              "DocumentMoniker": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\Foetel.cs",
+              "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\Foetel.cs",
+              "ToolTip": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\Foetel.cs",
+              "RelativeToolTip": "AbsztraktEtterem\\Models\\Foetel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:08:28.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Etel.cs",
+              "DocumentMoniker": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\Etel.cs",
+              "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\Etel.cs",
+              "ToolTip": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\Etel.cs",
+              "RelativeToolTip": "AbsztraktEtterem\\Models\\Etel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:08:28.511Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
