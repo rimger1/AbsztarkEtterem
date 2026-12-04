@@ -1,9 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\_rg\\AbsztarkEtterem\\",
+<<<<<<< HEAD
+<<<<<<< HEAD
+  "WorkspaceRootPath": "D:\\xampp\\htdocs\\aszmof\\",
   "Documents": [
     {
-<<<<<<< HEAD
       "AbsoluteMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|D:\\xampp\\htdocs\\aszmof\\absztraktetterem\\services\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|solutionrelative:absztraktetterem\\services\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -35,6 +36,11 @@
       "AbsoluteMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|d:\\xampp\\htdocs\\aszmof\\absztraktetterem\\models\\alkoholos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|solutionrelative:absztraktetterem\\models\\alkoholos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
 =======
+=======
+>>>>>>> bc15dcc3da25233713233af83adb51b565a023de
+  "WorkspaceRootPath": "D:\\_rg\\AbsztarkEtterem\\",
+  "Documents": [
+    {
       "AbsoluteMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|D:\\_rg\\AbsztarkEtterem\\absztraktetterem\\services\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|solutionrelative:absztraktetterem\\services\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -65,6 +71,9 @@
     {
       "AbsoluteMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|D:\\_rg\\AbsztarkEtterem\\absztraktetterem\\models\\alkoholmentes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{208EE5CA-4643-4FC0-8C6E-1BC105F7625B}|AbsztraktEtterem\\AbsztraktEtterem.csproj|solutionrelative:absztraktetterem\\models\\alkoholmentes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+<<<<<<< HEAD
+>>>>>>> bc15dcc3da25233713233af83adb51b565a023de
+=======
 >>>>>>> bc15dcc3da25233713233af83adb51b565a023de
     }
   ],
@@ -75,63 +84,26 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+<<<<<<< HEAD
+<<<<<<< HEAD
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-<<<<<<< HEAD
               "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Services\\Program.cs",
               "RelativeDocumentMoniker": "AbsztraktEtterem\\Services\\Program.cs",
               "ToolTip": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Services\\Program.cs",
               "RelativeToolTip": "AbsztraktEtterem\\Services\\Program.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAcwDcAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwCUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T10:08:28.508Z",
-=======
-              "DocumentIndex": 6,
-              "Title": "Alkoholos.cs",
-              "DocumentMoniker": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Models\\Alkoholos.cs",
-              "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\Alkoholos.cs",
-              "ToolTip": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Models\\Alkoholos.cs",
-              "RelativeToolTip": "AbsztraktEtterem\\Models\\Alkoholos.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:54:40.455Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FileIO.cs",
-              "DocumentMoniker": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Services\\FileIO.cs",
-              "RelativeDocumentMoniker": "AbsztraktEtterem\\Services\\FileIO.cs",
-              "ToolTip": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Services\\FileIO.cs",
-              "RelativeToolTip": "AbsztraktEtterem\\Services\\FileIO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:54:40.553Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Desszert.cs",
-              "DocumentMoniker": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Models\\Desszert.cs",
-              "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\Desszert.cs",
-              "ToolTip": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Models\\Desszert.cs",
-              "RelativeToolTip": "AbsztraktEtterem\\Models\\Desszert.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T09:54:40.561Z",
->>>>>>> bc15dcc3da25233713233af83adb51b565a023de
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-<<<<<<< HEAD
               "Title": "AlkoholMentes.cs",
               "DocumentMoniker": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\AlkoholMentes.cs",
               "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\AlkoholMentes.cs",
@@ -153,12 +125,38 @@
               "ViewState": "AgIAAAoAAAAAAAAAAAAUwB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T10:08:28.502Z",
+=======
+=======
+>>>>>>> bc15dcc3da25233713233af83adb51b565a023de
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Alkoholos.cs",
+              "DocumentMoniker": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Models\\Alkoholos.cs",
+              "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\Alkoholos.cs",
+              "ToolTip": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Models\\Alkoholos.cs",
+              "RelativeToolTip": "AbsztraktEtterem\\Models\\Alkoholos.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:54:40.455Z",
+<<<<<<< HEAD
+>>>>>>> bc15dcc3da25233713233af83adb51b565a023de
+=======
+>>>>>>> bc15dcc3da25233713233af83adb51b565a023de
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "FileIO.cs",
+<<<<<<< HEAD
+<<<<<<< HEAD
               "DocumentMoniker": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Services\\FileIO.cs",
               "RelativeDocumentMoniker": "AbsztraktEtterem\\Services\\FileIO.cs",
               "ToolTip": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Services\\FileIO.cs",
@@ -205,11 +203,27 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T10:08:28.511Z",
+=======
+=======
+>>>>>>> bc15dcc3da25233713233af83adb51b565a023de
+              "DocumentMoniker": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Services\\FileIO.cs",
+              "RelativeDocumentMoniker": "AbsztraktEtterem\\Services\\FileIO.cs",
+              "ToolTip": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Services\\FileIO.cs",
+              "RelativeToolTip": "AbsztraktEtterem\\Services\\FileIO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:54:40.553Z",
+<<<<<<< HEAD
+>>>>>>> bc15dcc3da25233713233af83adb51b565a023de
+=======
+>>>>>>> bc15dcc3da25233713233af83adb51b565a023de
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
+<<<<<<< HEAD
+<<<<<<< HEAD
               "Title": "Etel.cs",
               "DocumentMoniker": "D:\\xampp\\htdocs\\aszmof\\AbsztraktEtterem\\Models\\Etel.cs",
               "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\Etel.cs",
@@ -219,6 +233,21 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T10:08:28.511Z",
 =======
+=======
+>>>>>>> bc15dcc3da25233713233af83adb51b565a023de
+              "Title": "Desszert.cs",
+              "DocumentMoniker": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Models\\Desszert.cs",
+              "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\Desszert.cs",
+              "ToolTip": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Models\\Desszert.cs",
+              "RelativeToolTip": "AbsztraktEtterem\\Models\\Desszert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:54:40.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Ital.cs",
               "DocumentMoniker": "D:\\_rg\\AbsztarkEtterem\\AbsztraktEtterem\\Models\\Ital.cs",
               "RelativeDocumentMoniker": "AbsztraktEtterem\\Models\\Ital.cs",
@@ -227,7 +256,6 @@
               "ViewState": "AgIAABEAAAAAAAAAAAAuwCsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T09:54:40.561Z",
->>>>>>> bc15dcc3da25233713233af83adb51b565a023de
               "EditorCaption": ""
             },
             {
@@ -280,11 +308,11 @@
               "ViewState": "AgIAABEAAAAAAAAAAAAwwA0AAABgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T09:54:40.553Z",
+<<<<<<< HEAD
+>>>>>>> bc15dcc3da25233713233af83adb51b565a023de
+=======
+>>>>>>> bc15dcc3da25233713233af83adb51b565a023de
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }
