@@ -35,8 +35,9 @@ namespace AbsztraktEtterem
         {
             if (Ar < 0)
             {
-                throw new ArgumentException(
-                    "Az ár nem lehet negatív!");
+                Console.WriteLine("Az ár nem lehet negatív!");
+
+
             }
         }
     }
